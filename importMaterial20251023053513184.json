@@ -1,0 +1,3482 @@
+[
+  {
+    "productCode": "YKHD071",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "KIT ASCEND FLEX IMPLANTS OPTION CEMENTED STEMS",
+    "itemDescription": "KIT ASCEND FLEX IMPLANTS",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD046",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "KIT AEQUALIS REVERSED 2HUMERAL IMPLANTS",
+    "itemDescription": "KIT AEQUALIS REVERSED 2",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD073C",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "ASCEND FLEX HUMERAL HEADS LARGE",
+    "itemDescription": "ASCEND FLEX HUMERAL",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD073A",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "KIT ASCEND FLEX IMPLANTS HUMERAL HEADS",
+    "itemDescription": "KIT ASCEND FLEX IMPLANTS",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD066",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "KIT AEQUALIS PERFORM KEELED GLENOID IMPLANTS",
+    "itemDescription": "KIT AEQUALIS PERFORM KEELED GL",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD070",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "KIT ASCEND FLEX IMPLANTS HUMERAL STEMS",
+    "itemDescription": "KIT ASCEND FLEX IMPLANTS HUMER",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD069L",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "160 - ELBOW",
+    "productHierarchyCode": "225101160D98JE8S3D",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "LATITUDE EV LONG STEMS LEFT",
+    "itemDescription": "LATITUDE EV LONG STEMS LEFT",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD055",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "KIT SIMPLICITI IMPLANTS",
+    "itemDescription": "KIT SIMPLICITI IMPLANTS",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD086L",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "160 - ELBOW",
+    "productHierarchyCode": "225101160D98JF2S6D",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "LATITUDE ULNAR BUSHINGS LEFT",
+    "itemDescription": "LATITUDE ULNAR BUSHINGS LEFT",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD086",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "160 - ELBOW",
+    "productHierarchyCode": "225101160D98JF2S6D",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "LATITUDE ULNAR BUSHING",
+    "itemDescription": "LATITUDE ULNAR BUSHING",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD086A",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "160 - ELBOW",
+    "productHierarchyCode": "225101160D98JF2S6D",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "LATITUDE ULNAR BUSHING",
+    "itemDescription": "LATITUDE ULNAR BUSHING",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD090C",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "REVERSED II GLENOSPHERES 39MM IMPLANT KIT",
+    "itemDescription": "REVERSED II GLENOSPHERES",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD075B",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "KIT ASCEND FLEX IMPLANTS STANDARD INSERTS 39MM A AND C",
+    "itemDescription": "KIT ASCEND FLEX IMPLANTS",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD083",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "160 - ELBOW",
+    "productHierarchyCode": "225101160D98JE8S3D",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "STANDARD LAT EV LEFT IMPLANTS",
+    "itemDescription": "STANDARD LAT EV LEFT IMPLANTS",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD081",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "KIT ASCEND FLEX TITANIUM HUMERAL HEADS",
+    "itemDescription": "KIT ASCEND FLEX TITANIUM",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD088A",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "ASCEND FLEX LONG STEMS",
+    "itemDescription": "ASCEND FLEX LONG STEMS",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD089",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "KIT IMPLANTS AEQUALIS PERFORM+",
+    "itemDescription": "KIT IMPLANTS AEQUALIS PERFORM+",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD074",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "KIT ASCEND FLEX IMPLANTS TRAYS AND INSERTS",
+    "itemDescription": "KIT ASCEND FLEX IMPLANTS",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD084",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "160 - ELBOW",
+    "productHierarchyCode": "225101160D98JE8S3D",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "STANDARD LAT EV RIGHT IMPLANTS",
+    "itemDescription": "STANDARD LAT EV RIGHT IMPLANTS",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD075",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "KIT ASCEND FLEX IMPLANTS REVISION TRAYS AND INSERTS",
+    "itemDescription": "KIT ASCEND FLEX IMPLANTS",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD088",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "ASCEND FLEX STEMS B ANGLE ONLY",
+    "itemDescription": "ASCEND FLEX STEMS - B ANGLE",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD074A",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "KIT ASCEND FLEX IMPLANTS TRAYS AND INSERTS",
+    "itemDescription": "KIT ASCEND FLEX IMPLANTS",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD081A",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "KIT ASCEND FLEX TITANIUM HUMERAL HEADS LARGE SIZE",
+    "itemDescription": "KIT ASCEND FLEX TITANIUM",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD076",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "FLEX HUMERAL HEADS XLARGEARGE SIZES",
+    "itemDescription": "FLEX HUMERAL HEADS",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD075A",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "KIT ASCEND FLEX IMPLANTS REVISION INSERTS 39MM A AND C",
+    "itemDescription": "KIT ASCEND FLEX IMPLANTS",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD087",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "KIT ASCEND FLEX IMPLANTS REVERSED CEMENTED STEMS B",
+    "itemDescription": "KIT ASCEND FLEX IMPLANTS REVER",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD086R",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "160 - ELBOW",
+    "productHierarchyCode": "225101160D98JF2S6D",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "LATITUDE ULNAR BUSHINGS RIGHT",
+    "itemDescription": "LATITUDE ULNAR BUSHINGS RIGHT",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD090",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "ASCEND FLEX GLENOID SPHERES33 AND 39 IMPLANT KIT",
+    "itemDescription": "ASCEND FLEX GLENOID SPHERES",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHM004",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "APSI IMPLANT KIT",
+    "itemDescription": "APSI IMPLANT KIT",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD101",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "KIT IMPLANTS GLENE RTP",
+    "itemDescription": "KIT IMPLANTS GLENE RTP",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHFOREFOOT1K",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "165 - ASC-FOREFOOT",
+    "productHierarchyCode": "225123165E71KU1M7G",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "FOREFOOT 1 STERILE IMPLANT KIT0",
+    "itemDescription": "FOREFOOT 1 STERILE IMPLANT KIT",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHEVOMNIHKIT",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "165 - ASC-FOREFOOT",
+    "productHierarchyCode": "225123165E71KU1M7G",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "OMNITECH EVOLUTION AA17/AA29 STERILE IMPLANT KIT",
+    "itemDescription": "OMNITECH EVOLUTION AA17/AA29 S",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD107",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "REVIVE IMPLANT KIT",
+    "itemDescription": "REVIVE IMPLANT KIT",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD096",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "SHOULDER EXTRACTION SYSTEM0",
+    "itemDescription": "SHOULDER EXTRACTION SYSTEM",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHM005",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "RCPI IMPLANTS KIT 0",
+    "itemDescription": "RCPI IMPLANTS KIT",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD092",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "AEQUALIS PERFORM REVERSED LATERALISED IMPLANT KIT",
+    "itemDescription": "AEQUALIS PERFORM REVERSED LATE",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHM003",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "KIT IMPLANTS PYROCARDAN NEW",
+    "itemDescription": "KIT IMPLANTS PYROCARDAN NEW",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHL001",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "165 - ASC-FOREFOOT",
+    "productHierarchyCode": "225123165C09EW5YX3",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "FUSEFORCE",
+    "itemDescription": "FUSEFORCE",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD098",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "KIT IMPLANTS EPAULE ASCEND FLEX INSERTS ET PLATEFORMES",
+    "itemDescription": "KIT IMPLANTS EPAULE ASCEND FLE",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD093",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "AEQUALIS PERFORM+ REVERSED AUGMENTS IMPLANT KIT",
+    "itemDescription": "AEQUALIS PERFORM+ REVERSED",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD105",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "IMPLANTS KIT ASCEND FLEX A AND C HUMERAL STEMS",
+    "itemDescription": "IMPLANTS KIT ASCEND FLEX A AN",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD094",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "ASCEND FLEX GLENOID SPHERES33 AND 39 IMPLANT KIT",
+    "itemDescription": "ASCEND FLEX GLENOID SPHERES",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD103",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "IMPLANTS KIT ASCEND FLEX INSERTS FOR CONVERSION",
+    "itemDescription": "IMPLANTS KIT ASCEND FLEX INSER",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD102",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "KIT IMPLANTS GLENE RTP AVEC 39",
+    "itemDescription": "KIT IMPLANTS GLENE RTP AVEC 39",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD100",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "KIT IMPLANTS AEQUALIS REVERSED2 GLENE AVEC 39",
+    "itemDescription": "KIT IMPLANTS AEQUALIS REVERSED",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD104",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "IMPLANTS KIT ASCEND FLEX RETENTIVE INSERTS",
+    "itemDescription": "IMPLANTS KIT ASCEND FLEX RETEN",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHFOREFOOT2K",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "165 - ASC-FOREFOOT",
+    "productHierarchyCode": "225123165E71KU1M7G",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "FOREFOOT 2 STERILE IMPLANT KIT0",
+    "itemDescription": "FOREFOOT 2 STERILE IMPLANT KIT",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHD106",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "PYC HUMERAL HEAD IMPLANT KIT",
+    "itemDescription": "PYC HUMERAL HEAD",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD1012",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZH",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "INSPYRE SUPERIOR TRAY",
+    "itemDescription": "INSPYRE SUPERIOR TRAY",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD10120+"
+  },
+  {
+    "productCode": "YRAD05",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "TRAY FOR RADIAL HEAD INSTRUMENTATION",
+    "itemDescription": "TRAY FOR RADIAL HEAD INSTRUMEN",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD050%"
+  },
+  {
+    "productCode": "YRAD1011",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZH",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "INSPYRE BOX N DG 6/ BASE",
+    "itemDescription": "INSPYRE BOX N DG 6/ BASE",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD10110/"
+  },
+  {
+    "productCode": "YRAD01",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "AEQUALIS TRAY FOR FRACTURE INSTRUMENTATION ENGLISH MARKING",
+    "itemDescription": "AEQUALIS TRAY FOR FRACTURE INS",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD010"
+  },
+  {
+    "productCode": "YRAD10302",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "PERFORM CORE SET - TRAY",
+    "itemDescription": "PERFORM CORE SET - TRAY",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00840338602091"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD100",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "BIO-RSA INSTRUMENTATION BASE T",
+    "itemDescription": "BIO-RSA INSTRUMENTATION BASE T",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386999451"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YKHMICAKITB",
+    "itemType": "Kit",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "165 - ASC-FOREFOOT",
+    "productHierarchyCode": "225123165C39FE5ZV3",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "MICA STERILE IMPLANT KIT0",
+    "itemDescription": "MICA STERILE IMPLANT KIT",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD2101",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "PERFORM GLENOID BASE",
+    "itemDescription": "PERFORM GLENOID BASE",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386999468"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD1051",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "UPPER TRAY- SHOULDER RETRACTOR SYSTEM",
+    "itemDescription": "UPPER TRAY- SHOULDER RETRACTO",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832064953"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD1013",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZH",
+    "lotSerialControl": "Non-Tracked",
+    "longDescription": "INSPYRE BOX N DG 3 BASE",
+    "itemDescription": "INSPYRE BOX N DG 3/ BASE",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD10130%"
+  },
+  {
+    "productCode": "YRAD105",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "CASE WITH TRAYS - SHOULDER RETRACTOR SYSTEM",
+    "itemDescription": "CASE WITH TRAYS - SHOULDER RET",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832064748"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD14",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Non-Tracked",
+    "longDescription": "AEQUALIS TRAY FOR GERMAN FRACTURE INSTRUMENTATION",
+    "itemDescription": "AEQUALIS TRAY FOR GERMAN FRACT",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD140%"
+  },
+  {
+    "productCode": "YRAD1052",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "LOWER TRAY SHOULDER RETRACTOR SYSTEM",
+    "itemDescription": "LOWER TRAY SHOULDER RETRACTOR",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832064960"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD2102",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "PERFORM GLENOID UPPER TRAY",
+    "itemDescription": "PERFORM GLENOID UPPER TRAY",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386999475"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD10515",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "PERFORM AUGMENT EXPRESS TRAY",
+    "itemDescription": "PERFORM AUGMENT EXPRESS TRAY",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD135",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "FLEX SHOULDER SYSTEM BASE",
+    "itemDescription": "FLEX SHOULDER SYSTEM BASE",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD13503"
+  },
+  {
+    "productCode": "YRAD1053",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "OUTER CASE- SHOULDER RETRACTOR SYSTEM",
+    "itemDescription": "OUTER CASE- SHOULDER RETRACTO",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832065394"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD10683",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102931Z38KO4",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "TORNIER HRS INSTRUMENT INNER TRAY",
+    "itemDescription": "TORNIER HRS INSTRUMENT INNER",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00840338602893"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD121",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "AEQ. RETRACTOR SHOULDER SYSTEM BASE",
+    "itemDescription": "AEQ. RETRACTOR SHOULDER SYSTEM",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386987892"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD231LT",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "HUMERAL STEM INSTRUMENT CASE LOWER TRAY 1",
+    "itemDescription": "HUMERAL STEM INSTRUMENT CASE L",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832020713"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD2105",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "PERFORM GLENOID LARGE SIZERS CADDY",
+    "itemDescription": "PERFORM GLENOID LARGE SIZERS C",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386999505"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD231SE-1",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "AEQUALIS ASCEND FLEX EXPRESS INSTRUMENT CASE BASE",
+    "itemDescription": "AEQUALIS ASCEND FLEX EXPRESS",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD212",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "PERFORM GLENOID PEG BASE",
+    "itemDescription": "PERFORM GLENOID PEG BASE",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386999529"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD2103",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "PERFORM GLENOID SMALL SIZERS CADDY",
+    "itemDescription": "PERFORM GLENOID SMALL SIZERS C",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386999482"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD211",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "PERFORM GLENOID CORTILOC BASE",
+    "itemDescription": "PERFORM GLENOID CORTILOC BASE",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700434023152"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD2104",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "MEDIUM SIZERS CADDY",
+    "itemDescription": "MEDIUM SIZERS CADDY",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386999499"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD230",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "HUMERAL STEM INSTRUMENT CASE TRAY 1 OF 2",
+    "itemDescription": "HUMERAL STEM INSTRUMENT CASE T",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832020706"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD2106",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "PERFORM GLENOID X-LARGE SIZERS CADDY",
+    "itemDescription": "PERFORM GLENOID X-LARGE SIZER",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386999512"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD213",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "PERFORM GLENOID KEEL BASE",
+    "itemDescription": "PERFORM GLENOID KEEL BASE",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700434023169"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD234S",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "FLEX SHOULDER SYSTEM REVERSED ADAPTERS 12.5 DG TRAY BASE",
+    "itemDescription": "FLEX SHOULDER SYSTEM REVERSED",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386958151"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD10312",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "SYMMETRIC STEM INSTRUMENT TRAY",
+    "itemDescription": "SYMMETRIC STEM INSTRUMENT TRAY",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00840338602084"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD234",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "ASCEND FLEX REVERSED TRAY BASE",
+    "itemDescription": "ASCEND FLEX REVERSED TRAY BASE",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD23403"
+  },
+  {
+    "productCode": "YRAD235",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D04FW2N9A",
+    "materialStatus": "ZH",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "ASCEND FLEX SHOULDER REVERSED REVISION CASE BASE",
+    "itemDescription": "ASCEND FLEX SHOULDER REVERSED",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832019564"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD233",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "ASCEND FLEX HUM HEAD BASE",
+    "itemDescription": "ASCEND FLEX HUM HEAD BASE",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832021055"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD235S",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "FLEX SHOULDER SYSTEM REVERSED REVISION TRIALS CASE BASE",
+    "itemDescription": "FLEX SHOULDER SYSTEM REVERSED",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386958168"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD233X",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Non-Tracked",
+    "longDescription": "FLEX SHOULDER SYSTEM BASE",
+    "itemDescription": "FLEX SHOULDER SYSTEM BASE",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD233X01"
+  },
+  {
+    "productCode": "YRAD234M",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "TRAY-FLEX REVERSED TRIAL INSERT 33/39",
+    "itemDescription": "TRAY-FLEX REVERSED TRIAL INSER",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386958212"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD231SE-2",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "AEQUALIS ASCEND FLEX EXPRESS INSTRUMENT CASE TRAY",
+    "itemDescription": "AEQUALIS ASCEND FLEX EXPRESS",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD231UT",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "HUMERAL STEM INSTRUMENT CASE UPPER TRAY 1",
+    "itemDescription": "HUMERAL STEM INSTRUMENT CASE U",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832020720"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD231SE-3",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "AEQUALIS ASCEND FLEX EXPRESS INSTRUMENT CASE LID",
+    "itemDescription": "AEQUALIS ASCEND FLEX EXPRESS",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD238",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "FLEX SHOULDER SYSTEM PYC BOX",
+    "itemDescription": "FLEX SHOULDER SYSTEM PYC BOX",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386957963"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD236",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "FLEX SHOULDER SYSTEM STB HEAD INSTRUMENT BASE",
+    "itemDescription": "FLEX SHOULDER SYSTEM STB HEAD",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832019571"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD253S",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Non-Tracked",
+    "longDescription": "FLEX SHOULDER SYSTEM BASE",
+    "itemDescription": "FLEX SHOULDER SYSTEM BASE",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD253S0W"
+  },
+  {
+    "productCode": "YRAD261",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "PERFORM REVERSED STANDARD INSTRUMENT CASE TRAY",
+    "itemDescription": "PERFORM REVERSED STANDARD INST",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832065844"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD239-1",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "INTRAMEDULLARY CUT GUIDE INSTRUMENT CASE LID",
+    "itemDescription": "INTRAMEDULLARY CUT GUIDE INSTR",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832064700"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD252M",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "FLEX SHOULDER SYSTEM TRAY INCLUDING HALF SILICONE PIN MAT",
+    "itemDescription": "FLEX SHOULDER SYSTEM TRAY INCL",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386999543"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD262",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "PERFORM REVERSED GLENOSPHERE TRIALS INSTRUMENT CASE BASE",
+    "itemDescription": "PERFORM REVERSED GLENOSPHERE T",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832065813"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD239-2",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "INTRAMEDULLARY CUT GUIDE INSTRUMENT CASE BASE",
+    "itemDescription": "INTRAMEDULLARY CUT GUIDE INSTR",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832064717"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD237",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "ANGLED BIO-RSA BOX",
+    "itemDescription": "ANGLED BIO-RSA BOX",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386999536"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD251",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "AEQUALIS ASCEND FLEX HUMERAL STEM INSTRUMENT TRAY",
+    "itemDescription": "AEQUALIS ASCEND FLEX HUMERAL S",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832020928"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD238L",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "PYC AEQUALIS HUMERAL HEAD TRAY BASE",
+    "itemDescription": "PYC AEQUALIS HUMERAL HEAD TRAY",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD238L0S"
+  },
+  {
+    "productCode": "YRAD252S",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "FLEX SHOULDER SYSTEM UPPER TRAY",
+    "itemDescription": "FLEX SHOULDER SYSTEM UPPER TRA",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386958175"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD252",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZG",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "FLEX SHOULDER SYSTEM HUMERAL INSTRUMENT TRAY",
+    "itemDescription": "FLEX SHOULDER SYSTEM HUMERAL I",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832020935"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD271",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "PERFORM+ CORTILOC INSTRUMENT TRAY",
+    "itemDescription": "PERFORM+ CORTILOC INSTRUMENT T",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832065035"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD264",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "PERFORM+ REVERSED AUGMENT INSTRUMENT CASE BASE",
+    "itemDescription": "PERFORM+ REVERSED AUGMENT INST",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832065790"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD50",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "AEQUALIS FRACTURE COMMON TRAY FOR INSTRUMENTS SET LONG STEMS",
+    "itemDescription": "AEQUALIS FRACTURE COMMON TRAY",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD500%"
+  },
+  {
+    "productCode": "YRAD271S",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "PERFORM+ CORTILOC SP INSTRUMENT TRAY",
+    "itemDescription": "PERFORM+ CORTILOC SP INSTRUMEN",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832070053"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD60",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "RECONSTRUCTION SHOULDER INSTRUMENTATION - CUSTOM PRODUCTS",
+    "itemDescription": "RECONSTRUCTION SHOULDER INSTRU",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD29",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "COMMON AEQUALIS FRACTURE INSTRUMENT SET TRAY",
+    "itemDescription": "COMMON AEQUALIS FRACTURE INSTR",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD2905"
+  },
+  {
+    "productCode": "YRAD411",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "107 - Small Joints",
+    "productHierarchyCode": "225101107937Z44KP1",
+    "materialStatus": "ZH",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "INSTR FOR LATITUDE TOTAL ELBOW ULNAR RADIAL TRAY BASIC",
+    "itemDescription": "INSTR FOR LATITUDE TOTAL ELBOW",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD41100"
+  },
+  {
+    "productCode": "YRAD30",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "AEQUALIS FRACTURE USA INSTRUMENT SET TRAY",
+    "itemDescription": "AEQUALIS FRACTURE USA INSTRUME",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700434014280"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD273",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "PERFORM+ KEELED INSTRUMENT TRAY",
+    "itemDescription": "PERFORM+ KEELED INSTRUMENT TRA",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832065042"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD43",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "107 - Small Joints",
+    "productHierarchyCode": "225101107937Z44KP1",
+    "materialStatus": "ZH",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "INSTR FOR LATITUDE TOTAL ELBOW HUMERAL TRAY 3",
+    "itemDescription": "INSTR FOR LATITUDE TOTAL ELBOW",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD4301"
+  },
+  {
+    "productCode": "YRAD321",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "107 - Small Joints",
+    "productHierarchyCode": "225101107937Z44KP1",
+    "materialStatus": "ZH",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "INSTR FOR LATITUDE TOTAL ELBOW HUMERAL TRAY BASIC",
+    "itemDescription": "INSTR FOR LATITUDE TOTAL ELBOW",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD32100"
+  },
+  {
+    "productCode": "YRAD413",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "107 - Small Joints",
+    "productHierarchyCode": "225101107937Z44KP1",
+    "materialStatus": "ZH",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "INSTR FOR LATITUDE TOTAL ELBOW ULNAR RADIAL TRAY 2",
+    "itemDescription": "INSTR FOR LATITUDE TOTAL ELBOW",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD41302"
+  },
+  {
+    "productCode": "YRAD322",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "107 - Small Joints",
+    "productHierarchyCode": "225101107937Z44KP1",
+    "materialStatus": "ZH",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "INSTR FOR LATITUDE TOTAL ELBOW HUMERAL TRAY INSERT 1",
+    "itemDescription": "INSTR FOR LATITUDE TOTAL ELBOW",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD32201"
+  },
+  {
+    "productCode": "YRAD273S",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "PERFORM+ KEELED S INSTRUMENT TRAY",
+    "itemDescription": "PERFORM+ KEELED S INSTRUMENT T",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832071821"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD412",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "107 - Small Joints",
+    "productHierarchyCode": "225101107937Z44KP1",
+    "materialStatus": "ZH",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "INSTR FOR LATITUDE TOTAL ELBOW ULNAR RADIAL TRAY 1",
+    "itemDescription": "INSTR FOR LATITUDE TOTAL ELBOW",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD41201"
+  },
+  {
+    "productCode": "YRAD49",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "107 - Small Joints",
+    "productHierarchyCode": "225101107937Z44KP1",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "LATITUDE HUMERAL HEMIARTHROPLASTY",
+    "itemDescription": "LATITUDE HUMERAL HEMIARTHROPLA",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD4907"
+  },
+  {
+    "productCode": "YRAD65",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "107 - Small Joints",
+    "productHierarchyCode": "225101107937Z44KP1",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "R.H.S. BOX / BASE",
+    "itemDescription": "R.H.S. BOX / BASE",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD6505"
+  },
+  {
+    "productCode": "YRAD40",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "AEQUALIS REVERSED TRAY BOX 3",
+    "itemDescription": "AEQUALIS REVERSED TRAY BOX 3",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD400+"
+  },
+  {
+    "productCode": "YRAD7789",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "AFR HUMERAL INSTRUMENT TRAY",
+    "itemDescription": "AFR HUMERAL INSTRUMENT TRAY",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832068906"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD52",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Non-Tracked",
+    "longDescription": "AEQUALIS FRACTURE EUROPEAN TRAY FOR INSTRUMENTS",
+    "itemDescription": "AEQUALIS FRACTURE EUROPEAN TRA",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD5201"
+  },
+  {
+    "productCode": "YRAD82",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "AEQUALIS REVERSED II US HUMERAL BOX TRAY BOX 1 BASE",
+    "itemDescription": "AEQUALIS REVERSED II US HUMERA",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832023820"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD831",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "AEQUALIS REVERSED II US HUMERAL BOX TRAY BOX 2 INSERT",
+    "itemDescription": "AEQUALIS REVERSED II US HUMERA",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832023844"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD98",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "BOX NR2 BASE",
+    "itemDescription": "BOX NR2 BASE",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386987984"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD83",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "AEQUALIS REVERSED II US HUMERAL BOX TRAY BOX 2 BASE",
+    "itemDescription": "AEQUALIS REVERSED II US HUMERA",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832023837"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD981",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "AEQ REVERSED II NON CANNULATED TRAY",
+    "itemDescription": "AEQ REVERSED II NON CANNULATED",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386987946"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD97",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Non-Tracked",
+    "longDescription": "REVERSED II BOX N DG 1/ BASE",
+    "itemDescription": "REVERSED II BOX N DG 1/ B",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD970A"
+  },
+  {
+    "productCode": "YRAD952",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "REVERSED FRACTURE BOX INSERT",
+    "itemDescription": "REVERSED FRACTURE BOX INSERT",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386999567"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD7792",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "AFR EXTRACTION INSTRUMENT TRAY",
+    "itemDescription": "AFR EXTRACTION INSTRUMENT TRAY",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "00846832069255"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD982",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "AEQ REVERSED II CANNULATED TRAY",
+    "itemDescription": "AEQ REVERSED II CANNULATED TRA",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386987953"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD983",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "DIA. 25MM BASE PLATE TRAY",
+    "itemDescription": "DIA. 25MM BASE PLATE TRAY",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386987960"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD96",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "REVERSED II BOX / BASE",
+    "itemDescription": "REVERSED II BOX / BASE",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD9609"
+  },
+  {
+    "productCode": "YRAD972",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "AEQUALIS REVERSED II BOX NR1 TRAY",
+    "itemDescription": "AEQUALIS REVERSED II BOX NR1 T",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386987922"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD9378",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "PERFORM ANATOMIC EXPRESS TRAY",
+    "itemDescription": "PERFORM ANATOMIC EXPRESS TRAY",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD985",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D08GA4R8A",
+    "materialStatus": "ZH",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "REVERSED II GENERAL REPLACEMENT TRAY",
+    "itemDescription": "REVERSED II GENERAL REPLACEMEN",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386999574"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD988",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "BASE-AEQ REVERSED II GLENOID 33/39",
+    "itemDescription": "BASE-AEQ REVERSED II GLENOID 3",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386958229"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD971",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "AEQUALIS REVERSED II BOX NR1 BASE",
+    "itemDescription": "AEQUALIS REVERSED II BOX NR1 B",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386987915"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD951",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "AEQ. REVERSED FRACTURE BOX BASE",
+    "itemDescription": "AEQ. REVERSED FRACTURE BOX",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386999550"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD742",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D04FW5O2A",
+    "materialStatus": "ZH",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "AEQUALIS RESURFACING HEAD LOW TRAY MEDIUM RESURFACING HEAD",
+    "itemDescription": "AEQUALIS RESURFACING HEAD LOW",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAD74207"
+  },
+  {
+    "productCode": "YRAL13",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "166 - TOTAL ANKLE REPLACEMENT",
+    "productHierarchyCode": "225123166D70IR2C0D",
+    "materialStatus": "ZH",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "SALTO FIXED VERSION / TRAY",
+    "itemDescription": "SALTO FIXED VERSION / TRAY",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700434013603"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAL111",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "166 - TOTAL ANKLE REPLACEMENT",
+    "productHierarchyCode": "225123166D71IR4C2D",
+    "materialStatus": "ZH",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "SALTO COMMON INSTRUMENTS SET / LOWER TRAY",
+    "itemDescription": "SALTO COMMON INSTRUMENTS SET",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386989247"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAL152",
+    "itemType": "Instrument",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "166 - TOTAL ANKLE REPLACEMENT",
+    "productHierarchyCode": "225123166D71IR4C2D",
+    "materialStatus": "ZH",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "SALTO 2.1 LOWER TRAY FOR OPTIONAL INSTRUMENTATION",
+    "itemDescription": "SALTO 2.1 LOWER TRAY FOR OPTIO",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": ""
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": "+M380YRAL1520A"
+  },
+  {
+    "productCode": "YRAD987",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "AEQUALIS REVERSED II SMALL TRAY",
+    "itemDescription": "AEQUALIS REVERSED II SMALL TRA",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700434023091"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAL112",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "166 - TOTAL ANKLE REPLACEMENT",
+    "productHierarchyCode": "225123166D71IR4C2D",
+    "materialStatus": "ZH",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "SALTO COMMON INSTRUMENTS SET / UPPER TRAY",
+    "itemDescription": "SALTO COMMON INSTRUMENTS SET",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386989254"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  },
+  {
+    "productCode": "YRAD984",
+    "itemType": "Instrumentation",
+    "productDivision": "25 - Trauma and Extremities",
+    "productLine": "102 - Upper Extremities",
+    "productHierarchyCode": "225125102D07GA0R4A",
+    "materialStatus": "ZF",
+    "lotSerialControl": "Lot/Batch Tracked",
+    "longDescription": "DIA. 29MM BASE PLATE TRAY",
+    "itemDescription": "DIA. 29MM BASE PLATE TRAY",
+    "deliveryUnit": "1.000",
+    "deliveryUnitUom": "",
+    "secondaryUoM": "",
+    "conversionRates": [
+      {
+        "alternateUnitOfMeasure": "PCE",
+        "conversionRate": "1",
+        "gtin": "03700386987977"
+      }
+    ],
+    "primaryUom": "PCE",
+    "isSterile": "false",
+    "itemBarcode": ""
+  }
+]
